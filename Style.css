@@ -1,0 +1,28 @@
+body{
+    background-color: #aaaaaa;
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+h1{
+    color: red;
+    text-align: center;
+    font-size: 40px;
+    margin: 0px;
+}
+canvas {
+    border: 5px solid black;
+    display: flex;
+    background-color: #777777;
+    margin: auto;
+    image-rendering: pixelated;
+}
+#clock {
+    font-size: 20px;
+    text-align: center;
+    margin: 5px;
+}
+#scoreBoard {
+    font-size: 20px;
+    text-align: center;
+    margin: 5px;
+}
